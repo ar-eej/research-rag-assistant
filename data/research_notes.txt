@@ -1,0 +1,27 @@
+Artificial Intelligence
+Artificial Intelligence (AI) is a field of computer science concerned with building systems that perform tasks involving language processing, prediction, classification, pattern recognition, perception, and decision making. Most current systems are examples of narrow AI, meaning they are designed for specific tasks such as recommendation systems, speech recognition, image classification, fraud detection, or text generation. Artificial General Intelligence (AGI) refers to a theoretical system capable of performing many tasks across domains with human-level adaptability.
+
+
+Machine Learning
+Machine learning is a subfield of artificial intelligence that enables systems to learn patterns from data and make predictions or decisions without being explicitly programmed for every rule. It works by training models on data, identifying relationships, adjusting internal parameters, and improving accuracy over time.
+Machine learning is commonly used in prediction, classification, recommendation systems, fraud detection, speech recognition, computer vision, and forecasting. Supervised learning uses labelled data, unsupervised learning identifies hidden patterns in unlabelled data, and reinforcement learning improves decisions through rewards and penalties.
+
+
+Neural Networks
+Neural networks are machine learning models made of interconnected layers that process input data to recognize patterns and generate outputs. A typical structure includes input, hidden, and output layers, where training improves accuracy by reducing prediction errors.
+
+
+Deep Learning
+Deep learning is a type of machine learning that uses neural networks with many hidden layers to process complex data. It is commonly used in image recognition, speech recognition, natural language processing, recommendation systems, and prediction tasks.
+
+
+Transformers
+Transformers are neural network architectures widely used in natural language processing. They use an attention mechanism to understand relationships between words in context, improving tasks such as translation, summarization, question answering, and text generation.
+
+
+Large Language Models
+Large language models (LLMs) are transformer-based systems trained on large amounts of text to understand language patterns and generate human-like responses. They process text as tokens (small units of words or characters) and generate output by predicting the most probable next token based on context and learned probability patterns rather than retrieving fixed answers.
+
+
+Limitations of AI
+Artificial intelligence systems depend on data quality, computing power, and model design. Limitations include inaccurate outputs, sensitivity to incomplete or biased data, difficulty understanding context outside training patterns, and limited interpretability in some systems. Performance may decrease when models encounter unfamiliar situations or poor-quality data.
